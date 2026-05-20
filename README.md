@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VaultMedia — Documentation d'installation
 
 ## Prérequis
@@ -112,3 +113,5 @@ stripe.redirectToCheckout({ sessionId: session.id });
 | Audio  | MP3, AAC, FLAC, WAV, OGG     |
 | Vidéo  | MP4, WebM, MOV               |
 | Image  | JPG, PNG, GIF, WebP, SVG     |
+
+
