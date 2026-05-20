@@ -1,0 +1,19 @@
+# Root .htaccess
+Options -Indexes
+ServerSignature Off
+
+# Protect sensitive dirs
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(data|locked|uploads)/ - [F,L]
+  RewriteRule ^includes/ - [F,L]
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-XSS-Protection "1; mode=block"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "clipboard-read=(), clipboard-write=(self)"
+</IfModule>
